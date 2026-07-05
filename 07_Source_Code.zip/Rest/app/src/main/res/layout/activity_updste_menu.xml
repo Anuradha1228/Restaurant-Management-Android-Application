@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:background="@color/white"
+    android:layout_height="match_parent">
+    <!-- Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center_horizontal">
+
+        <!-- Header -->
+        <TextView
+            android:id="@+id/tvHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🍽 Manage Menu"
+            android:textSize="26sp"
+            android:textColor="#673AB7"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Search Bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="#33FFFFFF"
+            android:padding="8dp"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp"
+            android:layout_marginTop="4dp"
+            android:backgroundTint="#222222"
+            android:elevation="6dp"
+            android:clipToOutline="true">
+
+            <EditText
+                android:id="@+id/etSearch"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Search menu item..."
+                android:textColor="#000000"
+                android:textColorHint="#000000"
+                android:padding="8dp"
+                android:background="@android:color/transparent"
+                android:inputType="text"
+                android:drawableStart="@android:drawable/ic_menu_search" />
+
+            <Button
+                android:id="@+id/btnSearch"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Go"
+                android:backgroundTint="#FF5722"
+                android:textColor="#ffffff"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Input Section -->
+        <LinearLayout
+            android:id="@+id/inputSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#33FFFFFF"
+            android:padding="16dp"
+            android:elevation="8dp"
+            android:layout_marginBottom="14dp">
+
+            <EditText
+                android:id="@+id/etDishName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Dish Name"
+                android:drawableStart="@android:drawable/ic_menu_edit"
+                android:textColor="#000000"
+                android:textColorHint="#000000"
+                android:inputType="textCapWords"
+                android:padding="10dp"
+                />
+
+            <EditText
+                android:id="@+id/etDishPrice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Price (₹)"
+                android:drawableStart="@android:drawable/ic_menu_info_details"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#000000"
+                android:inputType="numberDecimal"
+                android:padding="10dp"
+                android:background="@android:color/transparent"
+                android:layout_marginTop="10dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="12dp">
+
+                <Button
+                    android:id="@+id/btnAddItem"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Add Item"
+                    android:backgroundTint="#FF5722"
+                    android:textStyle="bold"
+                    android:textColor="#ffffff"
+                    android:layout_marginEnd="6dp"
+                    android:padding="8dp" />
+
+                <Button
+                    android:id="@+id/btnDeleteItem"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Delete"
+                    android:backgroundTint="#FF5722"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:layout_marginStart="6dp"
+                    android:padding="8dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Menu Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Available Menu"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FF5722"
+            android:gravity="center"
+            android:layout_marginBottom="6dp" />
+
+        <!-- Scrollable Menu List -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="#1AD12929"
+            android:padding="8dp">
+
+            <LinearLayout
+                android:id="@+id/menuListContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Example Items -->
+                <TextView
+                    android:text="Paneer Butter Masala - ₹240"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="10dp"
+                    android:background="#33222222"
+                    android:textColor="#000000"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="6dp" />
+
+                <TextView
+                    android:text="Gobi Manchurian - ₹160"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="10dp"
+                    android:background="#33222222"
+                    android:textColor="#000000"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="6dp" />
+
+                <TextView
+                    android:text="Veg Crispy - ₹260"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="10dp"
+                    android:background="#33222222"
+                    android:textColor="#000000"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="6dp" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</FrameLayout>

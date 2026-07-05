@@ -1,0 +1,122 @@
+[
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_chatbot.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_chatbot.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_manage_chefs.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_manage_chefs.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_login.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_chef_chat.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_chef_chat.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/item_menu.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/item_menu.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/item_offer.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/item_offer.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_manage_tables.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_manage_tables.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/item_chat_message.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/item_chat_message.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/item_bill.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/item_bill.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/item_cart.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/item_cart.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/item_table.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/item_table.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_cart.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_cart.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_manage_menu.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_manage_menu.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/item_feedback.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/item_feedback.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_admin_chat.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_admin_chat.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_customer_home.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_customer_home.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/item_admin_menu.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/item_admin_menu.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_table_booking.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_table_booking.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_admin_dashboard.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_admin_dashboard.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_view_feedback.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_view_feedback.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_manage_offers.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_manage_offers.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_bill.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_bill.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_feedback.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_feedback.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_register.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/item_chef_order.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/item_chef_order.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_menu.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_menu.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_payment.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_payment.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_add_edit_menu_item.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_add_edit_menu_item.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/item_popular_dish.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/item_popular_dish.xml"
+    },
+    {
+        "merged": "com.ashray.restaurant.app-mergeDebugResources-43:/layout/activity_chef_dashboard.xml",
+        "source": "com.ashray.restaurant.app-main-46:/layout/activity_chef_dashboard.xml"
+    }
+]

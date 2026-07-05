@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AshrayRest"
+        tools:targetApi="31">
+
+        <!-- Entry point -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Auth screens -->
+        <activity android:name=".customer_login" android:exported="false" />
+        <activity android:name=".login"           android:exported="false" />
+        <activity android:name=".createaccount"   android:exported="false" />
+        <activity android:name=".Manager"         android:exported="false" />
+        <activity android:name=".admin"           android:exported="false" />
+        <activity android:name=".Chef"            android:exported="false" />
+
+        <!-- Customer screens -->
+        <activity android:name=".User"            android:exported="false" />
+        <activity android:name=".TableActivity"   android:exported="false" />
+        <activity android:name=".menu1"           android:exported="false" />
+        <activity android:name=".CartActivity"    android:exported="false" />
+        <activity android:name=".payment"         android:exported="false" />
+        <activity android:name=".FeedbackActivity" android:exported="false" />
+        <activity android:name=".LoadingActivity" android:exported="false" />
+        <activity android:name=".Done"            android:exported="false" />
+
+        <!-- Food category screens -->
+        <activity android:name=".starters"        android:exported="false" />
+        <activity android:name=".main_course"     android:exported="false" />
+        <activity android:name=".soup"            android:exported="false" />
+        <activity android:name=".salads"          android:exported="false" />
+        <activity android:name=".roti"            android:exported="false" />
+        <activity android:name=".rice"            android:exported="false" />
+        <activity android:name=".desert"          android:exported="false" />
+        <activity android:name=".beverage"        android:exported="false" />
+        <activity android:name=".dal"             android:exported="false" />
+        <activity android:name=".chat"            android:exported="false" />
+        <activity android:name=".thali"           android:exported="false" />
+
+        <!-- Admin screens -->
+        <activity android:name=".HomeActivity"          android:exported="false" />
+        <activity android:name=".OrdersActivity"        android:exported="false" />
+        <activity android:name=".MenuManagement"        android:exported="false" />
+        <activity android:name=".page1"                 android:exported="false" />
+        <activity android:name=".AddChefActivity"       android:exported="false" />
+        <activity android:name=".ViewChefsActivity"     android:exported="false" />
+        <activity android:name=".RemoveChefActivity"    android:exported="false" />
+        <activity android:name=".AdminFeedbackActivity" android:exported="false" />
+        <activity android:name=".ManageOffersActivity"  android:exported="false" />
+        <activity android:name=".SalesDashboardActivity" android:exported="false" />
+
+        <!-- Chef screens -->
+        <activity android:name=".ChefDashboardActivity"  android:exported="false" />
+        <activity android:name=".ChefFeedbackActivity"   android:exported="false" />
+
+        <!-- Post-payment / order completion -->
+        <activity android:name=".OrderCompleteActivity"  android:exported="false" />
+        <activity android:name=".BillActivity"           android:exported="false" />
+
+        <!-- AI Chatbot -->
+        <activity android:name=".ChatbotActivity" android:exported="false" />
+
+    </application>
+
+</manifest>

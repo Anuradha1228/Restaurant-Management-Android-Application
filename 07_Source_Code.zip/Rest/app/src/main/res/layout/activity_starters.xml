@@ -1,0 +1,868 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_screen">
+
+    <!-- Header -->
+    <LinearLayout
+        android:id="@+id/headerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:background="@color/nav_bg"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="8dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_media_previous"
+            android:tint="#FFFFFF"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Starters"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingStart="8dp"
+            android:fontFamily="serif" />
+    </LinearLayout>
+
+    <!-- Bottom Cart Bar -->
+    <LinearLayout
+        android:id="@+id/cartSummary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="@color/nav_bg"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:elevation="8dp"
+        android:gravity="center_vertical">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/itemsCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Items: 0"
+                android:textColor="#AAFFFFFF"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/totalAmount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Total: ₹0"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/viewCartButton"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="View Cart"
+            android:textSize="13sp"
+            android:textAllCaps="false"
+            android:textColor="@color/primary"
+            android:backgroundTint="#FFFFFF"
+            app:cornerRadius="20dp"
+            app:strokeColor="@color/primary"
+            app:strokeWidth="1dp" />
+    </LinearLayout>
+
+    <!-- Scrollable Items -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/headerLayout"
+        android:layout_above="@id/cartSummary"
+        android:clipToPadding="false"
+        android:padding="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Gobi Manchurian -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/gobi_manchurian" android:contentDescription="Gobi Manchurian" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Gobi Manchurian" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹160" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Crispy fried cauliflower florets tossed in a spicy and tangy Manchurian sauce."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addGobiManchurian"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Veg Manchurian -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/veg_manchurian" android:contentDescription="Veg Manchurian" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Veg Manchurian" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹160" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Crispy vegetable balls tossed in a flavorful and spicy Manchurian gravy."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addVegManchurian"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Paneer Chilly -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/paneer_chili" android:contentDescription="Paneer Chilly" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Paneer Chilly" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹240" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Soft paneer cubes stir-fried with capsicum and onions in a spicy chili sauce."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addPaneerChilly"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Paneer Manchurian -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/paneer_manchurian" android:contentDescription="Paneer Manchurian" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Paneer Manchurian" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹240" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Paneer cubes stir-fried with bell peppers, onions, garlic, and tangy chili sauce."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addPaneerManchurian"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Mashroom Manchurian -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/mashroom_manchurian" android:contentDescription="Mashroom Manchurian" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Mashroom Manchurian" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹220" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Mushroom pieces stir-fried with bell peppers, onions, garlic, and tangy chili sauce."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addMashroomManchurian"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Veg 65 -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/veg_sixtyfive" android:contentDescription="Veg 65" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Veg 65" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹170" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Crispy vegetables deep-fried and tossed in spicy, flavorful Indian-style masala."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addVeg65"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Finger Chips -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/finger_chips" android:contentDescription="Finger Chips" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Finger Chips" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹100" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Potato strips deep-fried until golden and crispy, served with ketchup or sauce."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addFingerChips"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Rosted Papad -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/rosted_papad" android:contentDescription="Rosted Papad" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Rosted Papad" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹25" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Crispy papad roasted over flame or in microwave, served as a crunchy snack."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addRostedPapad"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Fry Papad -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/fry_papad" android:contentDescription="Fry Papad" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Fry Papad" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹30" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Papad deep-fried until crispy and golden, served hot as a crunchy snack."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addFryPapad"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Masala Papad -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/masala_papad" android:contentDescription="Masala Papad" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Masala Papad" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹50" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Crispy papad topped with onions, tomatoes, chilies, coriander, and tangy spices."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addMasalaPapad"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Paneer Lollypop -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/paneer_lollypop" android:contentDescription="Paneer Lollypop" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Paneer Lollypop" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹260" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Crispy paneer cubes coated in spicy batter, deep-fried and served as finger food."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addPaneerLollypop"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Veg Crispy -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/veg_crispy" android:contentDescription="Veg Crispy" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Veg Crispy" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹260" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Crispy vegetable pieces deep-fried and tossed in a tangy, spicy sauce."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addVegCrispy"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Veg Chilly -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/veg_chilly" android:contentDescription="Veg Chilly" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Veg Chilly" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹240" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Stir-fried mixed vegetables cooked with onions, capsicum, and spicy chili sauce."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addVegChilly"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Paneer Mashroom Chilly -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/paneer_mashroom_chilly" android:contentDescription="Paneer Mashroom Chilly" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Paneer Mashroom Chilly" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹260" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Paneer and mushroom cubes stir-fried with bell peppers, onions, and spicy chili sauce."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addPaneerMashroomChilly"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Baby Corn Mashroom Chilly -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/baby_corn_mashroom_chilly" android:contentDescription="Baby Corn Mashroom Chilly" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Baby Corn Mashroom Chilly" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹240" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Baby corn and mushroom stir-fried with bell peppers, onions, and spicy chili sauce."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addBabyCornMashroomChilly"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Rosted Masala Papad -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/masala_papad" android:contentDescription="Rosted Masala Papad" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Rosted Masala Papad" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹50" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Crispy roasted papad topped with onions, tomatoes, chilies, coriander, and tangy spices."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addRostedMasalaPapad"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Onion Pakoda -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/onion_pakoda" android:contentDescription="Onion Pakoda" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Onion Pakoda" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹100" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Crispy onion fritters made with spiced gram flour batter, deep-fried until golden brown."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addOnionPakoda"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Mashroom Chilly -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/mashroom_manchurian" android:contentDescription="Mashroom Chilly" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Mashroom Chilly" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹230" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Mushroom pieces stir-fried with bell peppers, onions, and spicy tangy chili sauce."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addMashroomChilly"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Veg Harabara Kabab -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/harabharakabba" android:contentDescription="Veg Harabara Kabab" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Veg Harabara Kabab" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹280" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Spicy green vegetable patties made with peas, spinach, and herbs, shallow-fried until crisp."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addVegHarabaraKabab"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Veg Sheek Kabab -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/veg_sheek_kabab" android:contentDescription="Veg Sheek Kabab" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Veg Sheek Kabab" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹310" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Spiced mixed vegetable skewers shaped like kebabs and grilled or shallow-fried until golden."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addVegSheekKabab"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Paneer Tikka Dry -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp"
+                        android:scaleType="centerCrop" android:background="@drawable/image_rounded"
+                        android:clipToOutline="true" android:src="@drawable/paneertika" android:contentDescription="Paneer Tikka" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Paneer Tikka Dry" android:textColor="@color/text_primary"
+                            android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="₹310" android:textColor="@color/primary"
+                            android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Grilled cottage cheese marinated with yogurt and spices."
+                            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/addPaneerTikka"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:insetTop="0dp" android:insetBottom="0dp"
+                            android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false"
+                            app:backgroundTint="@color/primary" app:cornerRadius="10dp"
+                            android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

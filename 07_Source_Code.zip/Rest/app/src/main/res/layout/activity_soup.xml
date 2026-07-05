@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_screen">
+
+    <LinearLayout
+        android:id="@+id/headerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:background="@color/nav_bg"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="8dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp">
+        <ImageButton android:id="@+id/btnBack" android:layout_width="40dp" android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_media_previous" android:tint="#FFFFFF" android:contentDescription="Back" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="Soup" android:textColor="#FFFFFF" android:textSize="20sp"
+            android:textStyle="bold" android:paddingStart="8dp" android:fontFamily="serif" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/cartSummary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="@color/nav_bg"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:elevation="8dp"
+        android:gravity="center_vertical">
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:id="@+id/itemsCount" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Items: 0" android:textColor="#AAFFFFFF" android:textSize="12sp" />
+            <TextView android:id="@+id/totalAmount" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Total: ₹0" android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" />
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton android:id="@+id/viewCartButton"
+            android:layout_width="wrap_content" android:layout_height="40dp"
+            android:insetTop="0dp" android:insetBottom="0dp"
+            android:text="View Cart" android:textSize="13sp" android:textAllCaps="false"
+            android:textColor="@color/primary" android:backgroundTint="#FFFFFF"
+            app:cornerRadius="20dp" app:strokeColor="@color/primary" app:strokeWidth="1dp" />
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:layout_below="@id/headerLayout" android:layout_above="@id/cartSummary"
+        android:clipToPadding="false" android:padding="12dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" app:cardCornerRadius="16dp" app:cardElevation="3dp" app:cardBackgroundColor="@color/bg_card" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp" android:scaleType="centerCrop" android:background="@drawable/image_rounded" android:clipToOutline="true" android:src="@drawable/tomato_soup" android:contentDescription="Tomato Soup" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tomato Soup" android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="₹110" android:textColor="@color/primary" android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Smooth and tangy tomato soup with herbs and a hint of spice." android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton android:id="@+id/addTomatoSoup" android:layout_width="wrap_content" android:layout_height="36dp" android:insetTop="0dp" android:insetBottom="0dp" android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false" app:backgroundTint="@color/primary" app:cornerRadius="10dp" android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" app:cardCornerRadius="16dp" app:cardElevation="3dp" app:cardBackgroundColor="@color/bg_card" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp" android:scaleType="centerCrop" android:background="@drawable/image_rounded" android:clipToOutline="true" android:src="@drawable/veg_sweet_corn_soup" android:contentDescription="Veg Sweet Corn Soup" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Veg Sweet Corn Soup" android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="₹120" android:textColor="@color/primary" android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Creamy sweet corn soup loaded with vegetables and corn kernels." android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton android:id="@+id/addVegSweetCornSoup" android:layout_width="wrap_content" android:layout_height="36dp" android:insetTop="0dp" android:insetBottom="0dp" android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false" app:backgroundTint="@color/primary" app:cornerRadius="10dp" android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" app:cardCornerRadius="16dp" app:cardElevation="3dp" app:cardBackgroundColor="@color/bg_card" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp" android:scaleType="centerCrop" android:background="@drawable/image_rounded" android:clipToOutline="true" android:src="@drawable/plain_sweet_corn_soup" android:contentDescription="Plain Sweet Corn Soup" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Plain Sweet Corn Soup" android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="₹110" android:textColor="@color/primary" android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Light and comforting sweet corn soup with a smooth texture." android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton android:id="@+id/addPlainSweetCornSoup" android:layout_width="wrap_content" android:layout_height="36dp" android:insetTop="0dp" android:insetBottom="0dp" android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false" app:backgroundTint="@color/primary" app:cornerRadius="10dp" android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" app:cardCornerRadius="16dp" app:cardElevation="3dp" app:cardBackgroundColor="@color/bg_card" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp" android:scaleType="centerCrop" android:background="@drawable/image_rounded" android:clipToOutline="true" android:src="@drawable/veg_manchaw_soup" android:contentDescription="Veg Manchaw Soup" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Veg Manchaw Soup" android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="₹130" android:textColor="@color/primary" android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Spicy Indo-Chinese soup with vegetables and crispy noodles on top." android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton android:id="@+id/addVegManchawSoup" android:layout_width="wrap_content" android:layout_height="36dp" android:insetTop="0dp" android:insetBottom="0dp" android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false" app:backgroundTint="@color/primary" app:cornerRadius="10dp" android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" app:cardCornerRadius="16dp" app:cardElevation="3dp" app:cardBackgroundColor="@color/bg_card" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp" android:scaleType="centerCrop" android:background="@drawable/image_rounded" android:clipToOutline="true" android:src="@drawable/noodles_soup" android:contentDescription="Noodles Soup" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Noodles Soup" android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="₹130" android:textColor="@color/primary" android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Flavorful broth with soft noodles and fresh vegetables." android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton android:id="@+id/addNoodlesSoup" android:layout_width="wrap_content" android:layout_height="36dp" android:insetTop="0dp" android:insetBottom="0dp" android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false" app:backgroundTint="@color/primary" app:cornerRadius="10dp" android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" app:cardCornerRadius="16dp" app:cardElevation="3dp" app:cardBackgroundColor="@color/bg_card" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp" android:scaleType="centerCrop" android:background="@drawable/image_rounded" android:clipToOutline="true" android:src="@drawable/hot_and_sour_soup" android:contentDescription="Hot and Sour Soup" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hot and Sour Soup" android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="₹130" android:textColor="@color/primary" android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Classic tangy and spicy soup with mushrooms and vegetables." android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton android:id="@+id/addHotSourSoup" android:layout_width="wrap_content" android:layout_height="36dp" android:insetTop="0dp" android:insetBottom="0dp" android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false" app:backgroundTint="@color/primary" app:cornerRadius="10dp" android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" app:cardCornerRadius="16dp" app:cardElevation="3dp" app:cardBackgroundColor="@color/bg_card" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp" android:scaleType="centerCrop" android:background="@drawable/image_rounded" android:clipToOutline="true" android:src="@drawable/veg_clear_soup" android:contentDescription="Veg Clear Soup" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Veg Clear Soup" android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="₹90" android:textColor="@color/primary" android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Light and healthy clear broth with seasonal vegetables." android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton android:id="@+id/addVegClearSoup" android:layout_width="wrap_content" android:layout_height="36dp" android:insetTop="0dp" android:insetBottom="0dp" android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false" app:backgroundTint="@color/primary" app:cornerRadius="10dp" android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" app:cardCornerRadius="16dp" app:cardElevation="3dp" app:cardBackgroundColor="@color/bg_card" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp" android:scaleType="centerCrop" android:background="@drawable/image_rounded" android:clipToOutline="true" android:src="@drawable/palak_soup" android:contentDescription="Palak Soup" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Palak Soup" android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="₹130" android:textColor="@color/primary" android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nutritious spinach soup blended with spices and cream." android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton android:id="@+id/addPalakSoup" android:layout_width="wrap_content" android:layout_height="36dp" android:insetTop="0dp" android:insetBottom="0dp" android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false" app:backgroundTint="@color/primary" app:cornerRadius="10dp" android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" app:cardCornerRadius="16dp" app:cardElevation="3dp" app:cardBackgroundColor="@color/bg_card" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                    <ImageView android:layout_width="80dp" android:layout_height="80dp" android:scaleType="centerCrop" android:background="@drawable/image_rounded" android:clipToOutline="true" android:src="@drawable/mashroom_soup" android:contentDescription="Mashroom Soup" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mashroom Soup" android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="₹130" android:textColor="@color/primary" android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="2dp" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Rich and creamy mushroom soup with herbs and garlic." android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" />
+                        <com.google.android.material.button.MaterialButton android:id="@+id/addMashroomSoup" android:layout_width="wrap_content" android:layout_height="36dp" android:insetTop="0dp" android:insetBottom="0dp" android:text="Add to Cart" android:textSize="12sp" android:textAllCaps="false" app:backgroundTint="@color/primary" app:cornerRadius="10dp" android:layout_marginTop="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

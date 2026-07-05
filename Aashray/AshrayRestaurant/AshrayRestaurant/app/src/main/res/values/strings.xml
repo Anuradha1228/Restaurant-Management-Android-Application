@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ashray Restaurant</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Full Name</string>
+    <string name="phone">Phone Number</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="select_role">Select Role</string>
+    <string name="customer">Customer</string>
+    <string name="chef">Chef</string>
+    <string name="admin">Admin</string>
+    <string name="menu">Menu</string>
+    <string name="cart">Cart</string>
+    <string name="book_table">Book a Table</string>
+    <string name="place_order">Place Order</string>
+    <string name="payment">Payment</string>
+    <string name="feedback">Feedback</string>
+    <string name="chatbot">AI Assistant</string>
+    <string name="orders">Orders</string>
+    <string name="analytics">Analytics</string>
+    <string name="manage_menu">Manage Menu</string>
+    <string name="manage_offers">Manage Offers</string>
+    <string name="manage_tables">Manage Tables</string>
+    <string name="manage_chefs">Manage Chefs</string>
+    <string name="view_feedback">View Feedback</string>
+    <string name="chat">Chat</string>
+    <string name="logout">Logout</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="special_instructions">Special instructions (e.g. less spicy, no onion)</string>
+    <string name="cash_on_delivery">Cash on Delivery</string>
+    <string name="pay_online">Pay Online (UPI/Razorpay)</string>
+    <string name="submit_feedback">Submit Feedback</string>
+    <string name="total">Total</string>
+    <string name="pending">Pending</string>
+    <string name="completed">Completed</string>
+    <string name="mark_completed">Mark as Completed</string>
+    <string name="send">Send</string>
+    <string name="type_message">Type a message...</string>
+    <string name="welcome_ashray">Welcome to Ashray</string>
+    <string name="offers_title">Today\'s Offers</string>
+    <string name="popular_dishes">Popular Dishes</string>
+</resources>

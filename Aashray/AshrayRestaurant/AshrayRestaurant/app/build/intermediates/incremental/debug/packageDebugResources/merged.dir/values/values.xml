@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FF5722</color>
+    <color name="background">#FAFAFA</color>
+    <color name="black">#000000</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="green_available">#4CAF50</color>
+    <color name="grey_dark">#616161</color>
+    <color name="grey_light">#F5F5F5</color>
+    <color name="grey_medium">#9E9E9E</color>
+    <color name="primary">#E64A19</color>
+    <color name="primary_dark">#BF360C</color>
+    <color name="primary_light">#FF7043</color>
+    <color name="red_booked">#F44336</color>
+    <color name="status_completed">#388E3C</color>
+    <color name="status_pending">#FFA000</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="corner_radius">12dp</dimen>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="padding_large">24dp</dimen>
+    <dimen name="padding_medium">16dp</dimen>
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="text_size_body">14sp</dimen>
+    <dimen name="text_size_small">12sp</dimen>
+    <dimen name="text_size_title">20sp</dimen>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="admin">Admin</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="analytics">Analytics</string>
+    <string name="app_name">Ashray Restaurant</string>
+    <string name="book_table">Book a Table</string>
+    <string name="cart">Cart</string>
+    <string name="cash_on_delivery">Cash on Delivery</string>
+    <string name="chat">Chat</string>
+    <string name="chatbot">AI Assistant</string>
+    <string name="chef">Chef</string>
+    <string name="completed">Completed</string>
+    <string name="customer">Customer</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="email">Email</string>
+    <string name="feedback">Feedback</string>
+    <string name="firebase_database_url" translatable="false">https://YOUR_PROJECT.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">YOUR_PROJECT_NUMBER</string>
+    <string name="google_api_key" translatable="false">YOUR_API_KEY</string>
+    <string name="google_app_id" translatable="false">1:YOUR_PROJECT_NUMBER:android:YOUR_APP_ID</string>
+    <string name="google_crash_reporting_api_key" translatable="false">YOUR_API_KEY</string>
+    <string name="google_storage_bucket" translatable="false">YOUR_PROJECT.appspot.com</string>
+    <string name="login">Login</string>
+    <string name="logout">Logout</string>
+    <string name="manage_chefs">Manage Chefs</string>
+    <string name="manage_menu">Manage Menu</string>
+    <string name="manage_offers">Manage Offers</string>
+    <string name="manage_tables">Manage Tables</string>
+    <string name="mark_completed">Mark as Completed</string>
+    <string name="menu">Menu</string>
+    <string name="name">Full Name</string>
+    <string name="offers_title">Today\'s Offers</string>
+    <string name="orders">Orders</string>
+    <string name="password">Password</string>
+    <string name="pay_online">Pay Online (UPI/Razorpay)</string>
+    <string name="payment">Payment</string>
+    <string name="pending">Pending</string>
+    <string name="phone">Phone Number</string>
+    <string name="place_order">Place Order</string>
+    <string name="popular_dishes">Popular Dishes</string>
+    <string name="project_id" translatable="false">YOUR_PROJECT_ID</string>
+    <string name="register">Register</string>
+    <string name="select_role">Select Role</string>
+    <string name="send">Send</string>
+    <string name="special_instructions">Special instructions (e.g. less spicy, no onion)</string>
+    <string name="submit_feedback">Submit Feedback</string>
+    <string name="total">Total</string>
+    <string name="type_message">Type a message...</string>
+    <string name="view_feedback">View Feedback</string>
+    <string name="welcome_ashray">Welcome to Ashray</string>
+    <style name="CardStyle" parent="">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardBackgroundColor">@color/card_background</item>
+    </style>
+    <style name="OrangeButton" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+    <style name="Theme.AshrayRestaurant" parent="Theme.Material3.Light">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+    <style name="Theme.AshrayRestaurant.NoActionBar" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+    </style>
+</resources>

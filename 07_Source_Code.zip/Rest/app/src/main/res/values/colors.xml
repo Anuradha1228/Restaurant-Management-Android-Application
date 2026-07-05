@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand palette -->
+    <color name="primary">#FF6B35</color>
+    <color name="primary_dark">#E8521E</color>
+    <color name="primary_light">#FF9265</color>
+    <color name="primary_container">#FFF0E8</color>
+
+    <!-- Surface / Background -->
+    <color name="bg_screen">#F8FAFC</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="surface_dark">#1E293B</color>
+
+    <!-- Text -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_hint">#94A3B8</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Semantic -->
+    <color name="success">#059669</color>
+    <color name="success_light">#D1FAE5</color>
+    <color name="error">#DC2626</color>
+    <color name="error_light">#FEE2E2</color>
+    <color name="warning">#D97706</color>
+    <color name="warning_light">#FEF3C7</color>
+    <color name="info">#2563EB</color>
+    <color name="info_light">#DBEAFE</color>
+
+    <!-- Divider / border -->
+    <color name="divider">#E2E8F0</color>
+    <color name="border">#CBD5E1</color>
+
+    <!-- Bottom nav -->
+    <color name="nav_bg">#1E293B</color>
+    <color name="nav_selected">#FF6B35</color>
+    <color name="nav_unselected">#94A3B8</color>
+</resources>
